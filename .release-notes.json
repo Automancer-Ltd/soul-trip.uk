@@ -6,5 +6,11 @@
   "productionRef": "main",
   "deployTrigger": "push",
   "publishGithub": true,
+  "reviewedOmissions": [
+    {
+      "pattern": "^fix: pre-push hook scans the commits a push adds \\(t12242\\) \\(#44\\)$",
+      "reason": "Internal git hook only: the pre-push secret scan now checks the commits a push adds instead of the whole branch. No page, wording or behaviour a visitor sees changes. cf3ef31d6670, PR #44, t12242, 2026-12-14."
+    }
+  ],
   "glossary": []
 }
