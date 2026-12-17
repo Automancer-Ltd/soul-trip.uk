@@ -51,7 +51,7 @@ jobs:
           fetch-depth: 0
 
       - name: check unbounded outside calls
-        uses: Automancer-Ltd/estate-checks@d5f9c888a1ea5580db9f7a9f380b059ffeaaddce # v1.2.1
+        uses: Automancer-Ltd/estate-checks@v1
         with:
           exclude-paths: "scripts/test-negative-controls.mjs"
 
